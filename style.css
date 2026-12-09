@@ -1,0 +1,178 @@
+body {
+    background: linear-gradient(to bottom, pink, palevioletred);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+main h2, h3, ul {
+    color: rebeccapurple;
+}
+
+main ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.centertext {
+    text-align: center;
+}
+
+.centertext figure {
+    margin: 25px auto;      
+}
+
+.centertext figure img {
+    width: 280px;           
+    max-width: 100%;       
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;         
+}
+
+main .halloween {
+    color: darkgreen;
+}
+
+figure img {
+        width: 200px;
+        display: block;
+        border-radius: 15px;
+    }
+
+figcaption h5 {
+    color: black;
+    font-weight: bold;
+    margin: 2px;
+}
+
+main .christmas {
+    color: darkmagenta;
+}
+
+video {
+    width: 300px;
+}
+
+main p{
+    color: darkred;
+}
+
+header img {
+    width: 150px;
+    max-width: 85%;
+    height: auto;
+     border-radius: 15px;
+}
+
+header {
+    text-align: center;
+    padding: 0 15px;
+}
+
+footer {
+    margin: 5px;
+    text-align: center;
+    font-size: 75%;
+    color: black;
+}
+
+footer a {
+    font-weight: bold;
+}
+
+#checkbox-toggle {
+    display: none;
+}
+
+nav {
+    background-color: palevioletred;
+    max-width: 700px;
+    margin: 15px auto;
+    border-radius: 10px;
+    padding: 5px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    position: relative;
+}
+
+nav a {
+    display: block;
+    padding: .75em 1em;
+    color: pink;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.current {
+    border: 2px solid white;
+    border-radius: 5px;
+    margin: 0 5px 0 5px;
+}
+
+.menu-btn {
+    display: block;
+    font-size: 1.75em;
+    color: white;
+    padding: 0.3em 0.6em;
+    cursor: pointer;
+}
+
+.menu-btn::after {
+    content: "\2630";
+}
+
+#checkbox-toggle:checked + .menu-btn::after {
+    content: "\2716"; 
+}
+
+.menu {
+    display: none;
+}
+
+#checkbox-toggle:checked ~ .menu {
+    display: block;
+}
+
+table {
+    margin: 20px auto;
+}
+
+caption {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: rebeccapurple;       
+    margin-bottom: 10px;
+}
+
+th, td {
+    padding: 8px 25px;
+    text-align: left;
+}
+
+@media only screen and (min-width: 600px) {
+
+    .menu-btn {
+        display: none;
+    }
+    .menu {
+        display: flex;
+        width: 100%;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 5px 0;
+    }
+
+    .current {
+        margin: 0 10px;
+    }
+}
